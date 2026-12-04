@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.1.99 (2026-12-04)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [9332336](https://github.com/zerocluster/qbittorrent/commit/9332336); 👬 zdm)
+
+Compare with the previous release: [v1.1.98...v1.1.99](https://github.com/zerocluster/qbittorrent/compare/v1.1.98...v1.1.99)
+
 ### v1.1.98 (2026-12-03)
 
 **Other changes**:
