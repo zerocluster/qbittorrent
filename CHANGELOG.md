@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.2.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: rename env.name to env.appName (● [305a312](https://github.com/zerocluster/qbittorrent/commit/305a312); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename lifecycle hooks to afterStart (● [7e73d45](https://github.com/zerocluster/qbittorrent/commit/7e73d45); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [cab56bd](https://github.com/zerocluster/qbittorrent/commit/cab56bd), [687d700](https://github.com/zerocluster/qbittorrent/commit/687d700); 👬 zdm)
+
+Compare with the previous release: [v1.1.99...v1.2.0](https://github.com/zerocluster/qbittorrent/compare/v1.1.99...v1.2.0)
+
 ### v1.1.99 (2026-12-04)
 
 **Other changes**:
