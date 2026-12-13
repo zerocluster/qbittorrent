@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.2.5 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add app required components (● [af04f6a](https://github.com/zerocluster/qbittorrent/commit/af04f6a); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [edc7303](https://github.com/zerocluster/qbittorrent/commit/edc7303); 👬 zdm)
+
+Compare with the previous release: [v1.2.4...v1.2.5](https://github.com/zerocluster/qbittorrent/compare/v1.2.4...v1.2.5)
+
 ### v1.2.4 (2026-12-12)
 
 **Code refactoring**:
