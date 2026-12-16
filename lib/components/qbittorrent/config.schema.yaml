@@ -5,7 +5,7 @@
     httpPort: { type: integer, format: ip-port }
     torrentPort: { type: integer, format: ip-port }
 
-    nginx:
+    proxy:
       type: object
       properties:
         enabled: { type: boolean }
@@ -22,4 +22,4 @@
       required: [enabled, httpPort, httpsPort, torrentPort, serverNames]
 
   additionalProperties: false
-  required: [username, httpPort, torrentPort, nginx]
+  required: [username, httpPort, torrentPort, proxy]

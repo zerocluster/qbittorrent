@@ -7,7 +7,7 @@ config:
   httpPort: 80
   torrentPort: 6881
 
-  nginx:
+  proxy:
     enabled: true
     httpPort: 80
     httpsPort: 443
