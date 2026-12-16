@@ -1,5 +1,23 @@
 # Changelog
 
+### v1.3.0 (2026-12-16)
+
+**New features**:
+
+- \[MINOR] feat: add cluster service registration for qbittorrent ports (● [5eb444f](https://github.com/zerocluster/qbittorrent/commit/5eb444f); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename nginx configuration to proxy (● [b5ef236](https://github.com/zerocluster/qbittorrent/commit/b5ef236); 👬 zdm)
+
+- \[PATCH] refactor: route service registration through service discovery (● [29c23b2](https://github.com/zerocluster/qbittorrent/commit/29c23b2); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [a78cd99](https://github.com/zerocluster/qbittorrent/commit/a78cd99); 👬 zdm)
+
+Compare with the previous release: [v1.2.8...v1.3.0](https://github.com/zerocluster/qbittorrent/compare/v1.2.8...v1.3.0)
+
 ### v1.2.8 (2026-12-14)
 
 **Other changes**:
