@@ -1,5 +1,23 @@
 # Changelog
 
+### v1.3.1 (2026-12-17)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix proxy config (● [17437ff](https://github.com/zerocluster/qbittorrent/commit/17437ff); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: proxy upstreamPort removed (● [89c9dbe](https://github.com/zerocluster/qbittorrent/commit/89c9dbe); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [4778d7d](https://github.com/zerocluster/qbittorrent/commit/4778d7d); 👬 zdm)
+
+- chore(metadata): add cluster optional dependency (● [2d02459](https://github.com/zerocluster/qbittorrent/commit/2d02459); 👬 zdm)
+
+Compare with the previous release: [v1.3.0...v1.3.1](https://github.com/zerocluster/qbittorrent/compare/v1.3.0...v1.3.1)
+
 ### v1.3.0 (2026-12-16)
 
 **New features**:
