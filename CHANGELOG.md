@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.3.3 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename environments to configurations (● [bfbd88c](https://github.com/zerocluster/qbittorrent/commit/bfbd88c); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [371cbb4](https://github.com/zerocluster/qbittorrent/commit/371cbb4), [b1e7fc2](https://github.com/zerocluster/qbittorrent/commit/b1e7fc2); 👬 zdm)
+
+Compare with the previous release: [v1.3.2...v1.3.3](https://github.com/zerocluster/qbittorrent/compare/v1.3.2...v1.3.3)
+
 ### v1.3.2 (2026-12-18)
 
 **Other changes**:
